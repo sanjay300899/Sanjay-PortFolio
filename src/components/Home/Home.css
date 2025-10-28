@@ -1,0 +1,577 @@
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Poppins&display=swap');
+.home{
+  z-index: -100;
+  font-family: "Chakra Petch", Arial, sans-serif !important;
+}
+
+.hero {
+  width: 100%;
+  height: calc(100vh - 50px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transform: translateY(-50px);
+  animation: slideDown 1s ease-out forwards;
+}
+
+
+@keyframes slideDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.hand {
+  animation-name: wave-animation;
+  animation-duration: 2.5s;
+  animation-iteration-count: infinite;
+  transform-origin: 70% 70%;
+  display: inline-block;
+}
+
+/* Experience */
+
+.experience{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.experience_tabs{
+  margin-left: 5rem;
+}
+
+.experience .tabColumn{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 2rem;
+}
+.experience .tabContent{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.skill{
+  color: rgb(44, 121, 115);
+  border: 1px solid rgb(11, 11, 11);
+  cursor: pointer;
+  font-weight: 500;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.skill:hover{
+  border: 1px solid rgb(30, 137, 143) !important;
+  color: rgb(30, 137, 143) !important;
+}
+
+.tabItem{
+  margin: 15px;
+  background-color: rgb(255, 255, 255);
+  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.tabItem:hover{
+  cursor: pointer;
+}
+
+.experience h2{
+  color: rgb(17, 57, 103);
+  font-size: 1rem !important;
+}
+
+.experience h3{
+  color: rgb(71, 89, 94);
+  font-size: 0.9rem !important;
+}
+
+.experience p{
+  color: #8b8c8d;
+  font-size: 0.7rem !important;
+}
+
+.experience .ant-card-body{
+  padding: 15px;
+}
+@keyframes wave-animation {
+  0% {
+    transform: rotate(0deg);
+  }
+  15% {
+    transform: rotate(14deg);
+  }
+  30% {
+    transform: rotate(-8deg);
+  }
+  40% {
+    transform: rotate(14deg);
+  }
+  50% {
+    transform: rotate(-4deg);
+  }
+  60% {
+    transform: rotate(10deg);
+  }
+  70% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+.greeting {
+  display: flex;
+  align-items: center;
+  font-size: 2.6rem;
+  font-weight: 500;
+}
+
+.hero .name {
+  font-size: 6rem;
+  font-weight: 800;
+  line-height: 1.5;
+  margin: 0.8rem;
+  color: rgb(17, 57, 103);
+}
+
+.hero .designation {
+  font-size: 2.5rem !important;
+  font-weight: 600;
+  margin: 1rem;
+  color: rgb(16, 153, 149);
+}
+
+.typewriter {
+  display: flex;
+  flex-direction: row;
+}
+
+.typewriter {
+  font-size: 2rem;
+  color: rgb(7, 58, 120);
+  font-weight: 500;
+}
+
+.connect {
+  margin: 20px;
+}
+
+.connect:hover {
+  background-color: rgb(57, 150, 127) !important;
+  color: #2b7cb5;
+}
+
+.aboutMe {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(550px, 0.8fr));
+  align-items: center;
+}
+
+.aboutMe img {
+  justify-content: center;
+  margin: 0 auto;
+  margin: 0 auto;
+}
+
+.aboutMe h1 {
+  color: rgb(17, 57, 103);
+  font-size: 3rem !important;
+}
+
+.aboutavatar {
+  width: 300px;
+  display: block;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.aboutavatar:hover{
+  background: #ace7d6;
+  border-radius: 50%;
+}
+
+.about_content {
+  display: block;
+  margin: 0 auto;
+  margin-bottom: 100px;
+  font-size: 1.1rem;
+  font-weight: 550;
+  margin-top: 2rem;
+}
+
+.about_content p {
+  color: rgb(52, 89, 129);
+}
+
+.skills {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.skills h1, .experience h1 {
+  color: rgb(17, 57, 103);
+  font-size: 3rem !important;
+}
+
+.skill_row_container {
+  width: 90%;
+  margin-inline: auto;
+  overflow: hidden;   /* hides overflow */
+  position: relative;
+}
+
+.skill_row {
+  display: flex;
+  flex-direction: row;
+  width: max-content;  /* fit all children */
+  animation: scrollLeft 15s linear infinite;
+  font-weight: 500
+}
+
+.skill_row:hover{
+  animation-play-state: paused;
+  
+} 
+
+.skillIcon:hover{
+  color: rgb(32, 158, 141) !important;
+  cursor: pointer;
+}
+
+.skill_col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 20px;
+  min-width: 100px;
+}
+ 
+@keyframes scrollLeft {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);  /* move left by half (if duplicated) */
+  }
+}
+
+.tabRight h3 {
+  color: rgb(17, 57, 103);
+}
+
+.tabRight_each{
+  margin-left: 0.55rem;
+  margin-bottom: 0.55rem !important;
+ 
+}
+
+
+
+@media screen and (max-width: 500px) {
+
+  .exp_card_each_dark{
+    width: 320px !important;
+    margin: 0 auto !important;
+  }
+
+  .footer_connect h1 {
+  color: rgb(17, 57, 103);
+  font-size: 1.8rem !important;
+  font-weight: 800;
+}
+  
+
+  .exp_card_each_light{
+    width: 320px !important;
+    margin: 0 auto !important;
+  }
+
+  .tabItem{
+    width: 320px !important;
+  }
+
+  .tabRight_each{
+     width: 320px !important;
+  }
+
+  .dark-mode-text-about{
+    font-size: 1rem !important;
+    font-weight: 550;
+  }
+
+.light-mode-text-about h1:nth-child(1):hover {
+  color: red !important;
+}
+  .aboutMe p{
+    font-size: 1rem !important;
+    font-weight: 550;
+  }
+  .greeting {
+    display: flex;
+    align-items: center;
+    font-size: 2.2rem;
+  }
+
+  .tabRight_each{
+    margin-left: 0.95rem;
+    margin-right: 0.95rem;
+    margin-bottom: 1rem !important;
+   
+  }
+
+  .hero .name {
+    font-size: 3rem !important;
+    font-weight: 600;
+    line-height: 1.5;
+    text-align: center;
+    margin: 0.8rem;
+    color: rgb(17, 57, 103);
+  }
+
+  .hero .designation {
+    font-size: 2.5rem !important;
+    font-weight: 600;
+    margin: 1rem;
+    text-align: center;
+    color: rgb(65, 168, 165);
+  }
+
+  .typewriter {
+    font-size: 1.2rem;
+    color: rgb(7, 58, 120);
+    font-weight: 500;
+  }
+
+  .about_content {
+    text-align: center;
+  }
+
+  .aboutMe {
+    display: grid;
+    grid-template-columns: unset;
+    align-items: center;
+  }
+
+  .experience h1 {
+    font-size: 2rem !important;
+    font-weight: 800;
+  }
+
+  .experience h2{
+    color: rgb(17, 57, 103);
+    font-size: 0.9rem !important;
+  }
+  
+  .experience h3{
+    color: rgb(71, 89, 94);
+    font-size: 0.9rem !important;
+  }
+  
+  .experience p{
+    color: #8b8c8d;
+    font-size: 0.4rem !important;
+  }
+
+
+  .skills h1 {
+    font-size: 2rem !important;
+    font-weight: 800;
+  }
+
+  .aboutMe h1{
+    font-size: 2rem !important;
+    font-weight: 550;
+  }
+}
+
+
+@media screen and (min-width: 800px) and (max-width: 1100px) {
+
+
+  .tabRight{
+    width: 500px;
+  }
+
+  .tabItem .exp_card_light{
+    width: 250px !important;
+  }
+
+   .experience .tabContent{
+      display: grid;
+      grid-template-columns: 0.5fr 1fr !important;
+    }
+
+    .aboutMe {
+    display: grid;
+    grid-template-columns: unset;
+    align-items: center;
+  }
+
+  .about_content{
+    text-align: center;
+    
+  }
+
+  .light-mode-text-about{
+      font-size: 1rem !important;
+  }
+
+  .tabContent{
+    margin: 0 auto;
+  }
+
+  
+}
+
+@media screen and (min-width: 500px) and (max-width: 800px) {
+
+  .greeting {
+    display: flex;
+    align-items: center;
+    font-size: 2.2rem !important;
+  }
+
+  .light-mode-text-about{
+    font-weight: 800 !important;
+  }
+
+  .hero .name {
+    font-size: 3.5rem;
+    font-weight: 600;
+    line-height: 1.5;
+    margin: 0.8rem;
+    text-align: center;
+    color: rgb(17, 57, 103);
+  }
+
+  .hero .designation {
+    font-size: 2rem;
+    font-weight: 600;
+    margin: 1rem;
+    text-align: center;
+    color: rgb(65, 168, 165);
+  }
+
+  .typewriter {
+    font-size: 1.2rem;
+    color: rgb(7, 58, 120);
+    font-weight: 500;
+  }
+
+  .about_content {
+    margin-bottom: 0px;
+    margin-right: 0px;
+    text-align: center;
+  }
+
+  .aboutMe {
+    display: grid;
+    grid-template-columns: unset;
+    align-items: center;
+  }
+
+  .experience h2{
+    color: rgb(17, 57, 103);
+    font-size: 0.8rem;
+  }
+  
+  .experience h3{
+    color: rgb(71, 89, 94);
+    font-size: 0.7rem;
+  }
+  
+  .experience p{
+    color: #8b8c8d;
+    font-size: 0.5rem;
+  }
+
+  .experience .tabContent{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .experience h1 {
+    font-size: 2.5rem !important;
+  }
+
+  .experience{
+    margin-left: 0rem;
+  }
+}
+
+
+
+
+.light-mode{
+  background-color: #ffffff;
+}
+
+.dark-mode-text{
+  color: #ffffff !important;
+}
+
+.light-mode-text{
+  color: #000000 !important;
+}
+
+.light-mode-text-hero{
+  color: rgb(17, 57, 103) !important;
+}
+
+.dark-mode-skills{
+  color: #b0aeae !important;
+}
+
+.dark-mode-text-about{
+  
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+.light-mode-text-about{
+  color: rgb(17, 57, 103) !important;
+  font-weight: 550;
+  font-size: 1.3rem 
+  
+  !important;
+}
+
+.exp_card_light{
+  background-color: #fff;
+  border: 1px solid rgb(142, 205, 177);;
+  padding: 5px;
+  border-radius: 10px !important;
+  margin-top: 10px;
+  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.exp_card_dark{
+  background-color: rgb(38, 58, 85);
+  border: 1px solid rgb(92, 149, 131);
+  padding: 10px;
+  border-radius: 10px !important;
+  margin-top: 10px;
+}
+
+.exp_card_each_dark{
+  background-color: rgb(38, 58, 85) !important;
+  border: 1px solid rgb(142, 205, 177);
+}
+
+.exp_card_each_light{
+  background-color: #fff !important;
+  border: 1px solid rgb(170, 235, 206);
+}

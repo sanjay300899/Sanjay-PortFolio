@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Poppins&display=swap');
+.drawer {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #fafafa;
+  width: 100vw;
+  z-index: 100;
+  border-bottom: 1px solid #8aede8;
+  font-family: "Chakra Petch", Arial, sans-serif;;
+  box-shadow: 1px 1px 1px 1px rgb(214, 245, 222);
+}
+
+.section_item {
+  margin: 0.5rem;
+  cursor: pointer;
+}
+
+.active_item {
+  color: rgb(26, 147, 165) !important;
+  margin: 0.5rem;
+  cursor: pointer;
+}
+
+
+
+.dark-mode{
+  background-color: #171f2e !important;
+}
+
+.light-mode{
+  background-color: #ffffff;
+}
+
+.dark-mode-text{
+  color: #ffffff;
+}
+
+.light-mode-text{
+  color: #000000;
+}

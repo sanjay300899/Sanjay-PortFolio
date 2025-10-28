@@ -1,0 +1,184 @@
+.projects_container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 10px 40px 40px 40px;
+    height: auto;
+    overflow-y: auto;
+}
+
+.exp_card_title{
+    margin: 5px;
+    font-size: 2rem;
+    font-weight: 800;
+    text-align: center
+}
+
+.exp_card_content_summary{
+    text-align: center
+}
+
+.sde2_container{
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    border: 0.5px solid #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #95c0c1;
+    margin: 20px;
+}
+
+.sde2_title{
+    color: rgb(16, 153, 149);
+    font-weight: 800;
+    padding: 10px 10px 5px 10px;
+    left: 10px;
+    position: relative;
+    font-size: 1.3rem;
+}
+
+.company{
+    color: #1a1e2eff;
+    font-weight: 800;
+    left: 10px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    margin: 0px 10px 5px 10px;
+}
+
+.company_title{
+    color: rgb(22, 31, 73);
+    font-weight: 800;
+    font-size: 1rem !important;
+}
+
+.icon_company{
+    margin-left: 10px;
+}
+.icon_company:hover{
+    color: rgb(16, 153, 149) !important;
+    cursor: ponter;
+}
+
+.company_content{
+    left: 10px;
+    position: relative;
+    margin: 10px;
+    font-weight: 400;
+}
+
+.sde2_projects{
+    position: relative;
+    margin-left: 20px;
+    animation-name: fadeInOpacity;
+	animation-iteration-count: 1;
+	animation-timing-function: ease-in;
+	animation-duration: 1s;
+}
+
+@keyframes fadeInOpacity {
+	0% {
+		opacity: 0;
+	}
+	100% {
+		opacity: 1;
+	}
+}
+
+.Timeline{
+    position: relative;
+    left: 20px;
+    font-size: 0.8rem;
+    color: #898787;
+    font-weight: 800;
+}
+.project{
+    font-size: 1.2rem;
+    color: rgb(16, 153, 149);
+    font-weight: 800;
+    position: relative;
+    left: 10px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
+
+.discover {
+    width: auto;
+    font-weight: 600;
+    animation: highlightAnimation 2s infinite ease-in-out;;
+}
+
+@keyframes highlightAnimation{
+    0% {
+        opacity: 0.2;
+        text-shadow: 0 0 10px #ecf00e;
+    }
+    50%{
+        opacity: 0.8;
+        color: #f5ba0a !important;
+         text-shadow: 0 0 10px #f5ba0a;
+    }
+    100%{
+        opacity: 1;
+        color: #5f924e;
+         text-shadow: 0 0 10px #5f924e;
+    }
+}
+
+.about_project{
+    color: #191a1d !important;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+
+.project_individual{
+    color: #000 !important;
+    font-weight: 400;
+    font-size: 1rem
+}
+
+
+ul li{
+    color: #1d1f26 !important;
+}
+
+li{
+    display: 'flex';
+    gap: 20;
+    flex-direction: 'row';
+    align-items: 'center';
+    line-height: 1.6;
+    list-style-type: square;
+    font-weight: 500 !important;
+    font-size: 0.9rem;
+}
+
+
+
+.dark-mode-text{
+  color: #ffffff !important;
+}
+
+.light-mode-text{
+  color: #000000 !important;
+}
+
+.project_seperator{
+    height: 0.1rem;
+    background-color: #d5d5d2;
+    box-shadow: 0 0 2px #e0dfdf;
+    border-radius: 20px;
+    margin: 30px 10px 30px 10px;
+}
+
+/* Personal Project CSS */
+
+.personal_project{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
